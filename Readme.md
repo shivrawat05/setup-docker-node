@@ -28,16 +28,12 @@ This tool gives you **production-ready templates** in seconds.
 
 ### Global Usage (Recommended)
 
-```bash
 npx setup-docker-node
-```
 
 ### Local Installation
 
-```bash
 npm install -D setup-docker-node
 npx setup-docker-node
-```
 
 ### Skip Prompts (Use Defaults)
 
