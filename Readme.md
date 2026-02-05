@@ -131,12 +131,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-MIT © [Shivang Rawat](https://github.com/shivangrawat7)
+MIT © [Shivang Rawat](https://github.com/shivrawat05)
 
 ---
 
 ## 🔗 Links
 
 - [NPM Package](https://www.npmjs.com/package/setup-docker-node)
-- [GitHub Repository](https://github.com/shivangrawat7/setup-docker-node)
-- [Issues](https://github.com/shivangrawat7/setup-docker-node/issues)
+- [GitHub Repository](https://github.com/shivrawat05/setup-docker-node)
+- [Issues](https://github.com/shivrawat05/setup-docker-node/issues)
