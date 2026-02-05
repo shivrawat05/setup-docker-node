@@ -1,0 +1,16 @@
+{
+  "name": "setup-docker-node",
+  "version": "1.0.3",
+  "description": "Ready-made Docker setup for Node.js (Postgres / MySQL / Redis)",
+  "bin": {
+    "setup-docker-node": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "templates"
+  ],
+  "dependencies": {
+    "prompts": "^2.4.2"
+  },
+  "license": "MIT"
+}
